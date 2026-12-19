@@ -123,10 +123,6 @@ to upload, classify and search images via a simple UI.
 https://github.com/user-attachments/assets/d06eb607-2bb0-4b02-9861-c7d3ba1ff7c3
 
 
-## 🧑‍💻 Author
-
-**Ninad Gawali**  
-🔗 [GitHub Profile](https://github.com/NinadGawali)
 
 
 
